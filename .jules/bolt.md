@@ -1,0 +1,3 @@
+## 2025-08-03 - Unoptimized Static Assets in Public Directory
+**Learning:** In repositories without an automated build-step image optimization pipeline (like those primarily utilizing Vite static asset serving without image plugins), large PNG files placed directly in `public/` directories can silently bloat payload sizes. In this codebase, three public images totaled ~3.5MB, serving as a huge bottleneck for initial page load times and bandwidth consumption.
+**Action:** Before optimizing complex logic or components, always check static asset directories (like `client/public/`) for uncompressed, large images. Use tools like `pngquant` to quickly reduce file sizes for PNGs directly in the repo without sacrificing visual quality.
