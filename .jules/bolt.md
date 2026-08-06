@@ -1,0 +1,3 @@
+## 2025-08-06 - Image Optimization due to Missing Manifest
+**Learning:** This repository lacks a `package.json` file and actual frontend source code, making it primarily a Vite/TypeScript configuration and static asset shell. Standard Node.js/pnpm execution commands (`pnpm lint`, `pnpm test`) fail without this manifest. Static asset optimization (like compressing images) is the primary performance vector available.
+**Action:** When working in this repository, check for `package.json` before attempting to run Node-based build or test commands. Focus on static asset optimization (like using `pngquant` and `optipng` for images) as the primary performance improvement strategy when source code is absent.
